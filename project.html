@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Features Section</title>
+  <style>
+    /* Reset & Base Styles */
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: #f9fafb;
+      color: #1f2937;
+      line-height: 1.5;
+      padding: 4rem 1rem;
+    }
+
+    /* Features Container */
+    .features-section {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    /* Header */
+    .features-header {
+      text-align: center;
+      max-width: 600px;
+      margin: 0 auto 4rem auto;
+    }
+    .features-tagline {
+      font-size: 0.875rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #4f46e5; /* Modern Indigo */
+      margin-bottom: 0.5rem;
+    }
+    .features-title {
+      font-size: 2.25rem;
+      font-weight: 800;
+      line-height: 1.25;
+      color: #111827;
+      margin-bottom: 1rem;
+    }
+    .features-subtitle {
+      font-size: 1.125rem;
+      color: #4b5563;
+    }
+
+    /* Grid Layout */
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 2rem;
+    }
+
+    /* Feature Card */
+    .feature-card {
+      background: #ffffff;
+      padding: 2.5rem 2rem;
+      border-radius: 12px;
+      border: 1px solid #e5e7eb;
+      box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .feature-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+    }
+
+    /* Icons */
+    .feature-icon-wrapper {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 48px;
+      height: 48px;
+      background-color: #eef2ff;
+      color: #4f46e5;
+      border-radius: 8px;
+      margin-bottom: 1.5rem;
+    }
+    .feature-icon {
+      width: 24px;
+      height: 24px;
+    }
+
+    /* Card Content */
+    .feature-name {
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: #111827;
+      margin-bottom: 0.75rem;
+    }
+    .feature-description {
+      font-size: 1rem;
+      color: #4b5563;
+      margin-bottom: 1.5rem;
+    }
+    .feature-link {
+      display: inline-flex;
+      align-items: center;
+      font-size: 0.875rem;
+      font-weight: 600;
+      color: #4f46e5;
+      text-decoration: none;
+      transition: color 0.15s ease;
+    }
+    .feature-link:hover {
+      color: #3730a3;
+    }
+    .feature-link svg {
+      width: 16px;
+      height: 16px;
+      margin-left: 4px;
+      transition: transform 0.15s ease;
+    }
+    .feature-link:hover svg {
+      transform: translateX(4px);
+    }
+  </style>
+</head>
+<body>
+
+  <section class="features-section">
+    <!-- Section Header -->
+    <header class="features-header">
+      <p class="features-tagline">Deploy Faster</p>
+      <h2 class="features-title">Everything you need to scale your application</h2>
+      <p class="features-subtitle">Our robust suite of developer tools keeps your workflows efficient, automated, and secure from day one.</p>
+    </header>
+
+    <!-- Grid of Features -->
+    <div class="features-grid">
+      
+      <!-- Feature 1 -->
+      <article class="feature-card">
+        <div class="feature-icon-wrapper">
+          <!-- Lightning Bolt Icon -->
+          <svg class="feature-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
+          </svg>
+        </div>
+        <h3 class="feature-name">Lightning Fast CDN</h3>
+        <p class="feature-description">Deliver your content globally with sub-millisecond latency using our globally distributed edge networks.</p>
+        <a href="#" class="feature-link">
+          Learn more 
+          <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+          </svg>
+        </a>
+      </</article>
+
+      <!-- Feature 2 -->
+      <article class="feature-card">
+        <div class="feature-icon-wrapper">
+          <!-- Shield/Lock Icon -->
+          <svg class="feature-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" />
+          </svg>
+        </div>
+        <h3 class="feature-name">Enterprise Security</h3>
+        <p class="feature-description">Automated SSL encryption, DDoS protection, and role-based access control come built-in by default.</p>
+        <a href="#" class="feature-link">
+          Learn more 
+          <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+          </svg>
+        </a>
+      </</article>
+
+      <!-- Feature 3 -->
+      <article class="feature-card">
+        <div class="feature-icon-wrapper">
+          <!-- Chart Icon -->
+          <svg class="feature-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z" />
+          </svg>
+        </div>
+        <h3 class="feature-name">Real-Time Analytics</h3>
+        <p class="feature-description">Monitor traffic spikes, user behavior, and application errors as they happen with real-time logging.</p>
+        <a href="#" class="feature-link">
+          Learn more 
+          <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+          </svg>
+        </a>
+      </</article>
+
+    </div>
+  </section>
+
+</body>
+</html>
